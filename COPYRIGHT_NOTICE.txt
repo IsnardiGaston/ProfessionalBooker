@@ -1,0 +1,35 @@
+AVISO DE DERECHOS DE AUTOR
+==========================
+
+© 2024 Gastón Isnardi. Todos los derechos reservados.
+
+PROPIEDAD EXCLUSIVA
+===================
+
+Este código fuente y todo el software relacionado es propiedad exclusiva de 
+Gastón Isnardi. Queda estrictamente prohibido su uso, copia, modificación, 
+distribución o cualquier otra forma de utilización sin autorización expresa 
+por escrito del propietario.
+
+RESTRICCIONES DE USO
+====================
+
+- ❌ PROHIBIDO usar este código sin autorización
+- ❌ PROHIBIDO copiar o reproducir cualquier parte
+- ❌ PROHIBIDO modificar o crear trabajos derivados
+- ❌ PROHIBIDO distribuir o compartir con terceros
+- ❌ PROHIBIDO uso comercial o no comercial
+- ❌ PROHIBIDO ingeniería inversa
+
+CONTACTO PARA AUTORIZACIÓN
+==========================
+
+Gastón Isnardi
+Email: contacto@gastonisnardi.com
+
+Sin autorización expresa, cualquier uso constituye violación de derechos de 
+autor y será perseguido legalmente.
+
+FECHA: 2024
+PROPIETARIO: Gastón Isnardi
+DERECHOS: Todos los derechos reservados

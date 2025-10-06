@@ -1,0 +1,4 @@
+packages:
+  - backend/lambda/**
+  - backend/layers/**
+  - INFRA/**

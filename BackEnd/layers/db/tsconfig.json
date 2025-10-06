@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "outDir": "../../dist/layer",
+    "module": "CommonJS",
+    "target": "ES2022",
+    "lib": [
+      "es6",
+      "dom"
+    ],
+    "sourceMap": false,
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": [
+    "src/**/*.ts",
+  ],
+  "exclude": [
+    "node_modules",
+    "**/*.spec.ts"
+  ]
+}

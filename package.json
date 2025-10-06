@@ -1,0 +1,28 @@
+{
+  "name": "professional-booker",
+  "version": "1.0.0",
+  "description": "Sistema de reservas de turnos profesionales - Propiedad exclusiva de Gastón Isnardi",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build:layer": "pnpm --filter db build",
+    "build:lambda": "pnpm --filter lambda build",
+    "build": " pnpm run build:layer && pnpm run build:lambda",
+    "deploy": "pnpm --filter professional-booker cdk"
+  },
+  "keywords": [
+    "medical",
+    "appointments",
+    "chatbot",
+    "aws",
+    "serverless"
+  ],
+  "author": "Gastón Isnardi",
+  "license": "PROPRIETARY",
+  "copyright": "© 2024 Gastón Isnardi. Todos los derechos reservados.",
+  "private": true,
+  "repository": {
+    "type": "private",
+    "url": "private"
+  }
+}
